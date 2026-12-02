@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    tools:context=".RegistraionActivity">
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="24dp"
+    android:text="Registration Panel"
+    android:textColor="#744EFF"
+    android:textSize="24sp"
+    android:textStyle="bold"/>
+
+<LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/Icon1"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/pic1"
+        android:contentDescription="Email Icon"
+        android:layout_marginEnd="8dp" />
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Enter Your email"
+        android:inputType="textEmailAddress"
+        android:ems="14"
+        android:background="#FFFFFF"
+        android:paddingHorizontal="14dp"
+        android:layout_marginBottom="14dp"/>
+</LinearLayout>
+
+<LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_marginBottom="24dp"
+    android:gravity="center_vertical">
+
+    <ImageView
+        android:id="@+id/Icon2"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/pass"
+        android:contentDescription="Password Icon"
+        android:layout_marginEnd="8dp" />
+
+    <EditText
+        android:id="@+id/password1"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Enter Your Password"
+        android:inputType="textPassword"
+        android:ems="14"
+        android:background="#FFFFFF"
+        android:paddingHorizontal="14dp"
+        android:layout_marginBottom="14dp"/>
+</LinearLayout>
+
+<Button
+    android:id="@+id/register"
+    android:layout_width="179dp"
+    android:layout_height="49dp"
+    android:backgroundTint="#104ED8"
+    android:paddingHorizontal="14dp"
+    android:paddingVertical="8dp"
+    android:text="Login"
+    android:textColor="#FFFFFF"
+    android:textSize="16sp"
+    android:layout_marginBottom="16dp"/>
+
+<ProgressBar
+    android:id="@+id/regprogress"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:visibility="gone"
+    android:layout_marginBottom="16dp"/>
+<TextView
+    android:id="@+id/wantlog"
+    android:layout_width="wrap_content"
+    android:layout_height="24dp"
+    android:layout_marginBottom="24dp"
+    android:text="want to Login?"
+    android:textColor="#ff4efe"
+    android:textSize="20sp"
+    android:textStyle="bold" />
+    <ProgressBar
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/logprogress"
+        android:visibility="gone"/>
+<TextView
+    android:id="@+id/wantreg"
+    android:layout_width="149dp"
+    android:layout_height="31dp"
+    android:text="Register Now"
+    android:textColor="#6E4EFF"
+    android:textSize="20sp"
+    android:textStyle="bold"
+    android:layout_marginBottom="24dp"/>
+
+</LinearLayout>

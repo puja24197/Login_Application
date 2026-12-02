@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="clip_horizontal"
+    tools:context=".homeActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="Welcome to the Software Engineering lab"
+        android:textColor="#673AB7"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_gravity="center"/>
+    <ImageButton
+        android:layout_width="360dp"
+        android:layout_height="320dp"
+        android:id="@+id/icon3"
+        android:src="@drawable/img"
+        android:contentDescription="Software Engineer"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp"/>
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Hey! How are you!"
+        android:layout_gravity="center"
+        android:ems="14"
+        android:id="@+id/software"
+        android:layout_marginBottom="24dp"/>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/logout"
+        android:text="Logout"
+        android:layout_gravity="center"/>
+
+
+</LinearLayout>
