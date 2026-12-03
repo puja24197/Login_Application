@@ -62,11 +62,26 @@
             android:layout_marginBottom="24dp"/>
 
     </LinearLayout>
+    <ProgressBar
+        android:id="@+id/logprogress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:visibility="gone" />
 
     <Button
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Login/signup"
         android:id="@+id/Login"/>
+    <TextView
+        android:id="@+id/wantreg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Register now.."
+        android:textColor="#4EA7FF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
 
 </LinearLayout>
